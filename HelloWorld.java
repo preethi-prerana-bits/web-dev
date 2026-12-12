@@ -5,7 +5,7 @@ public class HelloWorld {
         String name = "Preethi";
 
         System.out.println("Hello, " + name + "!");
-        System.out.println("Welcome to Java programming. - version-1");
+        System.out.println("Welcome to Java programming. - version-2");
     }
 }
 
